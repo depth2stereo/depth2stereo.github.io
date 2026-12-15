@@ -128,6 +128,23 @@ h2 { font-family: var(--display); font-stretch: 80%; font-weight: 800; text-tran
 .refs .t a:hover { color: var(--red); }
 .refs .v { display: block; color: var(--grey); font-size: 15px; }
 
+/* reports */
+.reports { list-style: none; margin: 0; padding: 0; border-top: 3px solid var(--ink); }
+.reports li { display: grid; grid-template-columns: 56px 1fr auto; gap: 6px 18px; align-items: center; padding: 16px 0; border-bottom: 1px solid var(--hair); }
+.reports .code { font-family: var(--display); font-stretch: 68%; font-weight: 850; font-size: 34px; line-height: 1; color: var(--red); }
+.reports li:nth-child(even) .code { color: var(--cyan); }
+.reports .name { font-family: var(--display); font-stretch: 80%; font-weight: 800; text-transform: uppercase; font-size: 22px; line-height: 1.05; }
+.reports .when { display: block; font-family: var(--mono); font-size: 12px; text-transform: uppercase; color: var(--grey); margin-top: 4px; }
+.reports .get { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
+.reports .get a, .reports .get span { font: 600 12px var(--mono); text-transform: uppercase; text-decoration: none; border: 2px solid var(--ink); padding: 5px 10px; white-space: nowrap; }
+.reports .get a.main { background: var(--ink); color: var(--paper); }
+.reports .get a:hover { border-color: var(--red); color: var(--red); background: var(--paper); }
+.reports .get span { border-style: dashed; color: var(--grey); border-color: var(--grey); }
+@media (max-width: 640px) {
+  .reports li { grid-template-columns: 44px 1fr; }
+  .reports .get { grid-column: 2; justify-content: flex-start; }
+}
+
 footer { border-top: 3px solid var(--ink); }
 footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding-block: 16px 24px; text-transform: uppercase; color: var(--grey); }
 
@@ -157,6 +174,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wr
       <a href="#about">About</a>
       <a href="#example">Example</a>
       <a href="#use">Use</a>
+      <a href="#reports">Reports</a>
       <a href="#team">Team</a>
       <a href="#refs">References</a>
     </nav>
@@ -248,9 +266,25 @@ footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wr
   </div>
 </section>
 
+<section class="block" id="reports">
+  <div class="wrap">
+    <div class="label mono"><span class="n c">04</span>Reports</div>
+    <div>
+      <h2>Project documents</h2>
+      <p class="lead">Reports submitted for CMPE 491. Each opens as a PDF.</p>
+      <ol class="reports">
+        <li><span class="code">01</span><div><span class="name">Project Proposal</span><span class="when">16 October 2026</span></div><div class="get"><a class="main" href="reports/Cmpe491_Group26_ProjectProposal.pdf" target="_blank" rel="noopener">PDF &#8599;</a></div></li>
+        <li><span class="code">02</span><div><span class="name">Project Specifications</span><span class="when">23 October 2026</span></div><div class="get"><a class="main" href="reports/Cmpe491_Group26_ProjectSpecifications.pdf" target="_blank" rel="noopener">PDF &#8599;</a><a href="reports/Cmpe491_Group26_ProjectSpecifications_TR.pdf" target="_blank" rel="noopener" lang="tr">Türkçe</a></div></li>
+        <li><span class="code">03</span><div><span class="name">Analysis Report</span><span class="when">25 November 2026</span></div><div class="get"><a class="main" href="reports/Cmpe491_Group26_AnalysisReport_TR.pdf" target="_blank" rel="noopener" lang="tr">PDF (Türkçe) &#8599;</a><span>English soon</span></div></li>
+        <li><span class="code">04</span><div><span class="name">High-Level Design Report</span><span class="when">Due 31 December 2026</span></div><div class="get"><span>Coming soon</span></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
 <section class="block" id="team">
   <div class="wrap">
-    <div class="label mono"><span class="n c">04</span>Team</div>
+    <div class="label mono"><span class="n r">05</span>Team</div>
     <div>
       <h2>People</h2>
       <div class="people members">
@@ -271,7 +305,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wr
 
 <section class="block" id="refs">
   <div class="wrap">
-    <div class="label mono"><span class="n r">05</span>References</div>
+    <div class="label mono"><span class="n c">06</span>References</div>
     <div>
       <h2>Background reading</h2>
       <ol class="refs">
